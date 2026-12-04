@@ -15,6 +15,253 @@ body {
     padding: 20px;
 }
 
+/* =========================
+   NAVBAR
+========================= */
+
+.nav {
+    width: 100%;
+    max-width: 1500px;
+    min-height: 90px;
+    margin: auto;
+    padding: 0 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: relative;
+    background: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+}
+
+
+/* =========================
+   LOGO
+========================= */
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    color: #111111;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.logo-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #111111;
+    color: #ffffff;
+
+    border-radius: 13px;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+
+/* =========================
+   NAV LINKS
+========================= */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    list-style: none;
+}
+
+.nav-links a {
+    display: block;
+    padding: 15px 22px;
+
+    text-decoration: none;
+    color: #777777;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background: #f5f5f5;
+    color: #111111;
+}
+
+
+/* =========================
+   NAV ACTIONS
+========================= */
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-icon {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    background: transparent;
+    color: #111111;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.nav-icon .material-icons {
+    font-size: 25px;
+}
+
+.nav-icon:hover {
+    color: #f15b45;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   MOBILE MENU
+========================= */
+
+.menu-toggle,
+.mobile-menu {
+    display: none;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 950px) {
+
+    .nav {
+        min-height: 75px;
+        padding: 0 20px;
+    }
+
+    .nav-logo {
+        font-size: 22px;
+    }
+
+    .logo-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    /* Hide Desktop Links */
+    .nav-links {
+        display: none;
+    }
+
+    /* Keep Search and Shopping Bag */
+    .nav-actions {
+        gap: 10px;
+    }
+
+    /* Show Menu Icon */
+    .menu-toggle {
+        display: flex;
+    }
+
+    /* Mobile Dropdown */
+    .mobile-menu {
+        position: absolute;
+        top: calc(100% + 5px);
+        left: 15px;
+        right: 15px;
+
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        list-style: none;
+        padding: 12px;
+
+        background: #ffffff;
+        border: 1px solid #eeeeee;
+        border-radius: 18px;
+
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+
+        transition: all 0.3s ease;
+        z-index: 100;
+    }
+
+    .mobile-menu.show {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+
+    .mobile-menu a {
+        display: block;
+        padding: 14px 18px;
+
+        color: #555555;
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 500;
+
+        border-radius: 10px;
+        transition: 0.3s ease;
+    }
+
+    .mobile-menu a:hover {
+        background: #f5f5f5;
+        color: #111111;
+    }
+
+}
+
+
+/* Small Mobile */
+@media (max-width: 380px) {
+
+    .nav {
+        padding: 0 12px;
+    }
+
+    .nav-logo {
+        gap: 8px;
+        font-size: 20px;
+    }
+
+    .nav-actions {
+        gap: 5px;
+    }
+
+    .nav-icon {
+        width: 32px;
+    }
+
+    .nav-icon .material-icons {
+        font-size: 23px;
+    }
+
+}
+
 
 /* =========================
    HERO SECTION
